@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atelier Productivité - Menuiserie Alu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏭 Atelier Productivité</h1>
+            <p>Menuiserie Aluminium - Calcul automatique main d'œuvre<strong>(TND)</strong></p>
+        </header>
+        
+        <nav>
+            <button class="nav-btn active" data-view="dashboard">📊 Dashboard</button>
+            <button class="nav-btn" data-view="ouvriers">👥 Ouvriers</button>
+            <button class="nav-btn" data-view="produits">📦 Produits</button>
+            <button class="nav-btn" data-view="projets">📋 Nouveau Projet</button>
+        </nav>
+        
+        <main id="app">
+            <!-- Le contenu est chargé dynamiquement -->
+            <div class="loading">Chargement...</div>
+        </main>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
